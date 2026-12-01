@@ -1,0 +1,17 @@
+{
+  "name": "Mahj Girls",
+  "short_name": "Mahj Girls",
+  "id": "/mahj-girls/",
+  "start_url": "/mahj-girls/",
+  "scope": "/mahj-girls/",
+  "display": "standalone",
+  "background_color": "#FFF9EF",
+  "theme_color": "#47799F",
+  "icons": [
+    {
+      "src": "app-icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
